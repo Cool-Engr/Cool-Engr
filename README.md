@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<h1>  Hi :) I'm Yolanda 🌈<br>
+<h1>  Hi :) I'm Alex 🌈<br>
 </h1>
 <h3>Senior Software Engineer • Frontend Engineer • Full Stack Engineer</h3>
 
